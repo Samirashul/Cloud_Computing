@@ -1,12 +1,12 @@
 Exercise 1
 
-[!alt text](https://github.com/Samirashul/Cloud_Computing/blob/main/Lab_6_Homework/Lab_6_image_1.PNG)
+![alt text](https://github.com/Samirashul/Cloud_Computing/blob/main/Lab_6_Homework/Lab_6_image_1.PNG)
 
 
-[!alt text](https://github.com/Samirashul/Cloud_Computing/blob/main/Lab_6_Homework/Lab_6_image_2.PNG)
+![alt text](https://github.com/Samirashul/Cloud_Computing/blob/main/Lab_6_Homework/Lab_6_image_2.PNG)
 
 
-[!alt text](https://github.com/Samirashul/Cloud_Computing/blob/main/Lab_6_Homework/Lab_6_image_3.PNG)
+![alt text](https://github.com/Samirashul/Cloud_Computing/blob/main/Lab_6_Homework/Lab_6_image_3.PNG)
 
 Question:
 Why does Kubernetes automatically create a new pod after one is deleted?
@@ -16,10 +16,10 @@ To maintain the number of replicas declared in the deployment plan
 Exercise 2:
 
 
-[!alt text](https://github.com/Samirashul/Cloud_Computing/blob/main/Lab_6_Homework/Lab_6_image_4.PNG)
+![alt text](https://github.com/Samirashul/Cloud_Computing/blob/main/Lab_6_Homework/Lab_6_image_4.PNG)
 
 
-[!alt text](https://github.com/Samirashul/Cloud_Computing/blob/main/Lab_6_Homework/Lab_6_image_5.PNG)
+![alt text](https://github.com/Samirashul/Cloud_Computing/blob/main/Lab_6_Homework/Lab_6_image_5.PNG)
 
 Exercise 3:
 
@@ -49,7 +49,7 @@ Exercise 5:
 Task 1: 
 
 
-[!alt text](https://github.com/Samirashul/Cloud_Computing/blob/main/Lab_6_Homework/Lab_6_image_6.PNG)
+![alt text](https://github.com/Samirashul/Cloud_Computing/blob/main/Lab_6_Homework/Lab_6_image_6.PNG)
 
 0.52 * 24 = $12.48
 
